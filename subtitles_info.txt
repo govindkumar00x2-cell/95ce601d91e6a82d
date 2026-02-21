@@ -1,0 +1,66 @@
+# Subtitles for [Toonworld4all] The Amazing World of Gumball S01E08 480p
+
+Language: eng
+Title: English
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/b8e61a8ac7f44b3292d733e16b340b61.ass
+Filename: 783cc2314905d1d7_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Subtitle 2
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/8ebb52122b2378845dfb0a8f184b6043.ass
+Filename: f097ae26b00e806c_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: chi
+Title: Chinese Simplified
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/5b9de905bcc82798dc8cb58551450513.ass
+Filename: 0ab9f9aad92ed004_chi_2.ass
+
+--------------------------------------------------------------------------------
+
+Language: chi
+Title: Chinese Traditional
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/cd827a5689b5eb3115cab22334eeb04b.ass
+Filename: 59d1d907ed39551a_chi_3.ass
+
+--------------------------------------------------------------------------------
+
+Language: hin
+Title: Hindi
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/16f9e44f165b42c44e7d4b4d4716aa5e.ass
+Filename: be456804644abb75_hin_4.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Indonesian
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/37668f0a59f11e685dbdd27793b50e2e.ass
+Filename: 0232292682b35034_eng_5.ass
+
+--------------------------------------------------------------------------------
+
+Language: tha
+Title: Thai
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/2451e95c61409b308941577e1f1a2148.ass
+Filename: 435f29b64176dc47_tha_6.ass
+
+--------------------------------------------------------------------------------
+
+Language: vie
+Title: Vietnamese
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/0db864b63161f12df0b13d1973ee1f0b.ass
+Filename: 451c575033c9a700_vie_7.ass
+
+--------------------------------------------------------------------------------
+

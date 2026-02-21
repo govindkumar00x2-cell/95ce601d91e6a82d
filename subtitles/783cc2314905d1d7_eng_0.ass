@@ -1,0 +1,463 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.02,0:00:02.42,Default,,0,0,0,,[theme music playing]
+Dialogue: 0,0:00:25.46,0:00:26.50,Default,,0,0,0,,[school bell rings]
+Dialogue: 0,0:00:27.22,0:00:28.66,Default,,0,0,0,,[laughter]
+Dialogue: 0,0:00:34.46,0:00:35.94,Default,,0,0,0,,Aww.
+Dialogue: 0,0:00:37.14,0:00:39.38,Default,,0,0,0,,Hey, Bobert, kick it over! Come on, dude!
+Dialogue: 0,0:00:47.38,0:00:48.38,Default,,0,0,0,,[thunk]
+Dialogue: 0,0:00:48.50,0:00:51.34,Default,,0,0,0,,-[scoffs] Bobert.\N-Oh, good job there, robo-dork.
+Dialogue: 0,0:00:51.42,0:00:52.78,Default,,0,0,0,,-Hey, take it easy.\N-Why?
+Dialogue: 0,0:00:52.86,0:00:54.26,Default,,0,0,0,,It's not like you can hurt his feelings.
+Dialogue: 0,0:00:54.34,0:00:55.70,Default,,0,0,0,,He's not a real boy.
+Dialogue: 0,0:00:57.54,0:00:58.58,Default,,0,0,0,,I'm a banana!
+Dialogue: 0,0:00:59.90,0:01:01.18,Default,,0,0,0,,Oh.
+Dialogue: 0,0:01:02.82,0:01:05.14,Default,,0,0,0,,Would you like a cup of tea,\NMrs. Wigglelocks?
+Dialogue: 0,0:01:05.22,0:01:06.90,Default,,0,0,0,,Don't mind if I do, Mrs. Pumpernickel.
+Dialogue: 0,0:01:06.98,0:01:09.50,Default,,0,0,0,,And could I interest you\Nin a dynamite cupcake?
+Dialogue: 0,0:01:09.66,0:01:10.98,Default,,0,0,0,,[excited cheer]
+Dialogue: 0,0:01:13.02,0:01:14.30,Default,,0,0,0,,Huh.
+Dialogue: 0,0:01:16.42,0:01:18.14,Default,,0,0,0,,Hey, Bobert. What's wrong?
+Dialogue: 0,0:01:18.62,0:01:20.14,Default,,0,0,0,,Oh... Nothing.
+Dialogue: 0,0:01:20.22,0:01:23.22,Default,,0,0,0,,Oh. Come on.\NYou can tell us. We're friends.
+Dialogue: 0,0:01:23.30,0:01:25.74,Default,,0,0,0,,I just wish I was a real boy.
+Dialogue: 0,0:01:25.82,0:01:28.34,Default,,0,0,0,,Well, wish no more. We'll help you.
+Dialogue: 0,0:01:28.42,0:01:29.54,Default,,0,0,0,,Really?
+Dialogue: 0,0:01:32.30,0:01:33.62,Default,,0,0,0,,What's that?
+Dialogue: 0,0:01:33.70,0:01:36.18,Default,,0,0,0,,It's the algorithm for "smile."
+Dialogue: 0,0:01:36.26,0:01:38.02,Default,,0,0,0,,Bobert, you've got a lot to learn.
+Dialogue: 0,0:01:38.10,0:01:39.58,Default,,0,0,0,,If you want to be real,
+Dialogue: 0,0:01:39.66,0:01:41.42,Default,,0,0,0,,then you have to have proper emotions.
+Dialogue: 0,0:01:41.50,0:01:42.46,Default,,0,0,0,,Define "emotions."
+Dialogue: 0,0:01:42.54,0:01:44.78,Default,,0,0,0,,You know, like feelings and stuff.
+Dialogue: 0,0:01:44.86,0:01:45.78,Default,,0,0,0,,Define "feelings."
+Dialogue: 0,0:01:45.86,0:01:48.30,Default,,0,0,0,,You know,\Nwhen you feel things-- like pain.
+Dialogue: 0,0:01:48.38,0:01:49.42,Default,,0,0,0,,Define "pain."
+Dialogue: 0,0:01:49.50,0:01:51.26,Default,,0,0,0,,OK, look, let me demonstrate.
+Dialogue: 0,0:01:51.34,0:01:53.42,Default,,0,0,0,,Here, Darwin, describe this.
+Dialogue: 0,0:01:55.10,0:01:55.90,Default,,0,0,0,,Ow.
+Dialogue: 0,0:01:55.98,0:01:57.98,Default,,0,0,0,,-How does that feel?\N-Horrible!
+Dialogue: 0,0:01:58.06,0:01:59.42,Default,,0,0,0,,Ah, yes, yes, of course.
+Dialogue: 0,0:01:59.50,0:02:01.06,Default,,0,0,0,,Can you be more precise?
+Dialogue: 0,0:02:01.14,0:02:02.18,Default,,0,0,0,,Describe it.
+Dialogue: 0,0:02:02.26,0:02:03.90,Default,,0,0,0,,Feels... Feels...
+Dialogue: 0,0:02:04.02,0:02:05.42,Default,,0,0,0,,Like this!
+Dialogue: 0,0:02:05.54,0:02:06.66,Default,,0,0,0,,[screams]
+Dialogue: 0,0:02:07.50,0:02:09.78,Default,,0,0,0,,[Gumball] Ow. Ow.
+Dialogue: 0,0:02:09.86,0:02:12.06,Default,,0,0,0,,You're making me cry.
+Dialogue: 0,0:02:12.14,0:02:14.74,Default,,0,0,0,,But when you cry, I cry.
+Dialogue: 0,0:02:17.54,0:02:20.34,Default,,0,0,0,,I'm so sorry. I didn't mean to hurt you.
+Dialogue: 0,0:02:20.42,0:02:22.78,Default,,0,0,0,,Me, neither.\NI don't know what I was thinking.
+Dialogue: 0,0:02:24.10,0:02:27.10,Default,,0,0,0,,-I love you, buddy!\N-I love you, too!
+Dialogue: 0,0:02:30.82,0:02:33.66,Default,,0,0,0,,And that, Bobert, is emotions.\NDo you understand?
+Dialogue: 0,0:02:33.74,0:02:35.94,Default,,0,0,0,,Affirmative. Emotion equals "x" over "y"
+Dialogue: 0,0:02:36.02,0:02:37.74,Default,,0,0,0,,plus the square root of the hypotenuse.
+Dialogue: 0,0:02:37.82,0:02:40.34,Default,,0,0,0,,Nerd! Look, man,\Nif you want to be a real boy,
+Dialogue: 0,0:02:40.42,0:02:42.42,Default,,0,0,0,,you've got to be cooler than that.
+Dialogue: 0,0:02:42.50,0:02:44.34,Default,,0,0,0,,A lot cooler.
+Dialogue: 0,0:02:44.42,0:02:46.46,Default,,0,0,0,,Commencing compressor adjustment.
+Dialogue: 0,0:02:46.66,0:02:49.42,Default,,0,0,0,,Bobert, just do as I do.
+Dialogue: 0,0:02:49.50,0:02:51.26,Default,,0,0,0,,[upbeat music plays]
+Dialogue: 0,0:02:53.06,0:02:54.06,Default,,0,0,0,,Go ahead.
+Dialogue: 0,0:02:57.06,0:02:59.74,Default,,0,0,0,,Come on. Give it a bit more... bounce.
+Dialogue: 0,0:02:59.82,0:03:00.78,Default,,0,0,0,,Like this.
+Dialogue: 0,0:03:04.30,0:03:05.66,Default,,0,0,0,,Dude, what are you doing?
+Dialogue: 0,0:03:05.74,0:03:07.02,Default,,0,0,0,,I'm cool-walking.
+Dialogue: 0,0:03:07.10,0:03:09.10,Default,,0,0,0,,You look like you're fourth grade nothing.
+Dialogue: 0,0:03:09.74,0:03:11.94,Default,,0,0,0,,I concur with the aquatic life-form.
+Dialogue: 0,0:03:12.02,0:03:14.34,Default,,0,0,0,,"I concur with the aquatic life-form."
+Dialogue: 0,0:03:14.46,0:03:17.06,Default,,0,0,0,,Bobert, if anyone is to believe\Nyou are a real boy,
+Dialogue: 0,0:03:17.14,0:03:18.70,Default,,0,0,0,,you need to lose that robot voice.
+Dialogue: 0,0:03:18.82,0:03:20.18,Default,,0,0,0,,May I simulate yours?
+Dialogue: 0,0:03:20.30,0:03:21.58,Default,,0,0,0,,Excellent choice.
+Dialogue: 0,0:03:21.70,0:03:23.10,Default,,0,0,0,,Excellent choice.
+Dialogue: 0,0:03:23.18,0:03:24.66,Default,,0,0,0,,Excellent choice.
+Dialogue: 0,0:03:24.74,0:03:27.22,Default,,0,0,0,,Hi, my name's Gumball,\Nand my head is so big,
+Dialogue: 0,0:03:27.30,0:03:29.30,Default,,0,0,0,,I have to go in the other room\Nto look at it.
+Dialogue: 0,0:03:29.42,0:03:30.82,Default,,0,0,0,,[laughter]
+Dialogue: 0,0:03:32.26,0:03:33.94,Default,,0,0,0,,Did you hear? I laughed.
+Dialogue: 0,0:03:34.02,0:03:36.42,Default,,0,0,0,,I have feelings. I am a real boy.
+Dialogue: 0,0:03:36.50,0:03:37.74,Default,,0,0,0,,Thanks!
+Dialogue: 0,0:03:41.10,0:03:42.10,Default,,0,0,0,,Dude, little tip--
+Dialogue: 0,0:03:42.18,0:03:43.98,Default,,0,0,0,,Normal people don't hug for this long.
+Dialogue: 0,0:03:44.42,0:03:46.06,Default,,0,0,0,,Just a little longer?
+Dialogue: 0,0:03:48.66,0:03:52.66,Default,,0,0,0,,I'm a real boy on the inside,\Nbut not on the outside.
+Dialogue: 0,0:03:52.86,0:03:53.66,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:03:54.90,0:03:56.90,Default,,0,0,0,,Initiating transformation.
+Dialogue: 0,0:03:56.98,0:03:57.94,Default,,0,0,0,,[woman] Bobert!
+Dialogue: 0,0:03:58.02,0:04:02.10,Default,,0,0,0,,-Time for dinner simulation.\N-Coming, Mom-unit.
+Dialogue: 0,0:04:04.26,0:04:05.06,Default,,0,0,0,,[giggling]
+Dialogue: 0,0:04:05.58,0:04:08.10,Default,,0,0,0,,-Gumball's a dreamboat.\N-Sensitive, funny.
+Dialogue: 0,0:04:08.18,0:04:09.42,Default,,0,0,0,,Smart, and punctual.
+Dialogue: 0,0:04:09.50,0:04:11.18,Default,,0,0,0,,He's just perfect.
+Dialogue: 0,0:04:12.14,0:04:13.42,Default,,0,0,0,,I'm not even trying.
+Dialogue: 0,0:04:15.26,0:04:16.66,Default,,0,0,0,,Looks like my combination changed.
+Dialogue: 0,0:04:17.82,0:04:19.66,Default,,0,0,0,,It's lucky I have this paper clip.
+Dialogue: 0,0:04:26.34,0:04:28.58,Default,,0,0,0,,Huh. Works every time.
+Dialogue: 0,0:04:28.66,0:04:30.22,Default,,0,0,0,,Huh? Where's all my stuff?
+Dialogue: 0,0:04:30.70,0:04:31.66,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:04:31.78,0:04:32.86,Default,,0,0,0,,[bell rings]
+Dialogue: 0,0:04:39.66,0:04:40.54,Default,,0,0,0,,Hey!
+Dialogue: 0,0:04:40.62,0:04:44.62,Default,,0,0,0,,Sorry, dude. You know the rules,\Nonly one burger per student.
+Dialogue: 0,0:04:44.70,0:04:46.66,Default,,0,0,0,,So, can I have mine?
+Dialogue: 0,0:04:46.74,0:04:50.34,Default,,0,0,0,,Nice try, Gumball,\Nbut you were here 10 minutes ago.
+Dialogue: 0,0:04:50.42,0:04:52.42,Default,,0,0,0,,Here you go, sweetie. Still warm.
+Dialogue: 0,0:04:52.50,0:04:55.10,Default,,0,0,0,,This is getting weird.\NWhat's going on today?
+Dialogue: 0,0:04:55.18,0:04:56.10,Default,,0,0,0,,[Penny giggles]
+Dialogue: 0,0:04:56.22,0:04:57.42,Default,,0,0,0,,Penny!
+Dialogue: 0,0:04:57.54,0:04:59.74,Default,,0,0,0,,Wait. She's talking to someone.
+Dialogue: 0,0:05:01.30,0:05:04.06,Default,,0,0,0,,I never realized how sensitive,\Nfunny, smart,
+Dialogue: 0,0:05:04.14,0:05:05.66,Default,,0,0,0,,and punctual you are, Gumball.
+Dialogue: 0,0:05:05.74,0:05:06.78,Default,,0,0,0,,What?
+Dialogue: 0,0:05:06.86,0:05:08.14,Default,,0,0,0,,Come here.
+Dialogue: 0,0:05:12.22,0:05:13.18,Default,,0,0,0,,Bye, Gumball!
+Dialogue: 0,0:05:13.26,0:05:14.94,Default,,0,0,0,,[in Gumball's voice]\NI'll pick you up at 8:00, cupcake!
+Dialogue: 0,0:05:15.02,0:05:16.14,Default,,0,0,0,,[Penny giggles]
+Dialogue: 0,0:05:17.46,0:05:18.98,Default,,0,0,0,,-[normal voice] What?\N-"Cupcake"?
+Dialogue: 0,0:05:19.06,0:05:20.14,Default,,0,0,0,,"Cupcake"?
+Dialogue: 0,0:05:20.22,0:05:21.82,Default,,0,0,0,,What do you think you're doing?
+Dialogue: 0,0:05:21.90,0:05:24.94,Default,,0,0,0,,When I said you could copy me,\NI didn't mean "steal my life"!
+Dialogue: 0,0:05:25.02,0:05:28.26,Default,,0,0,0,,But that's the logical conclusion\Nof this course of action--
+Dialogue: 0,0:05:28.34,0:05:31.02,Default,,0,0,0,,Observe, assimilate, replace.
+Dialogue: 0,0:05:31.82,0:05:34.02,Default,,0,0,0,,What the-- OK, give me one good reason
+Dialogue: 0,0:05:34.10,0:05:37.02,Default,,0,0,0,,not to hit you right now--\Napart from the fact you're made of metal.
+Dialogue: 0,0:05:37.10,0:05:39.98,Default,,0,0,0,,Because I am you.
+Dialogue: 0,0:05:40.70,0:05:42.38,Default,,0,0,0,,What are you talking about?
+Dialogue: 0,0:05:42.46,0:05:45.26,Default,,0,0,0,,I know everything about you.\NI know how you walk...
+Dialogue: 0,0:05:45.34,0:05:47.30,Default,,0,0,0,,[in Gumball's voice] How you talk.\N[normal voice] How you behave.
+Dialogue: 0,0:05:47.38,0:05:50.90,Default,,0,0,0,,I am you. Only better.
+Dialogue: 0,0:05:50.98,0:05:54.34,Default,,0,0,0,,There's only room in this town\Nfor one Gumball, and that's me!
+Dialogue: 0,0:05:54.42,0:05:56.30,Default,,0,0,0,,Let's see how long you can fool people.
+Dialogue: 0,0:05:56.38,0:05:58.42,Default,,0,0,0,,Challenge accepted.
+Dialogue: 0,0:06:00.02,0:06:03.42,Default,,0,0,0,,And for the record,\NI do not look like a clown's Toaster!
+Dialogue: 0,0:06:04.74,0:06:07.62,Default,,0,0,0,,Stupid electronic trash can copying me.
+Dialogue: 0,0:06:07.70,0:06:10.30,Default,,0,0,0,,Who does he think he is? I'm the original!
+Dialogue: 0,0:06:13.54,0:06:14.62,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:14.70,0:06:16.50,Default,,0,0,0,,What's going on here?
+Dialogue: 0,0:06:22.30,0:06:24.42,Default,,0,0,0,,I can't believe this report card.
+Dialogue: 0,0:06:24.50,0:06:26.02,Default,,0,0,0,,What's happened to you, Gumball?
+Dialogue: 0,0:06:26.10,0:06:28.10,Default,,0,0,0,,You're, like, the same, but better.
+Dialogue: 0,0:06:28.18,0:06:30.62,Default,,0,0,0,,You're the best son\Na family could wish for.
+Dialogue: 0,0:06:30.70,0:06:33.10,Default,,0,0,0,,-No!\N-We love you, Gumball.
+Dialogue: 0,0:06:33.22,0:06:34.50,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:06:45.34,0:06:46.30,Default,,0,0,0,,[sniffling]
+Dialogue: 0,0:06:52.82,0:06:54.54,Default,,0,0,0,,[sobbing]
+Dialogue: 0,0:06:56.74,0:06:58.18,Default,,0,0,0,,{\an8}Whoo-hoo!
+Dialogue: 0,0:06:58.26,0:07:00.50,Default,,0,0,0,,{\an8}OK, it's time to play a game.
+Dialogue: 0,0:07:00.58,0:07:01.70,Default,,0,0,0,,{\an8}-Dodge or dare!\N-Dodge or dare!
+Dialogue: 0,0:07:01.78,0:07:02.70,Default,,0,0,0,,-Roll the dice!\N-Roll the dice!
+Dialogue: 0,0:07:02.78,0:07:03.94,Default,,0,0,0,,No!
+Dialogue: 0,0:07:04.02,0:07:06.62,Default,,0,0,0,,Give me back my life,\Nyou shapeshifting garbage can!
+Dialogue: 0,0:07:06.70,0:07:08.10,Default,,0,0,0,,I'm the real Gumball!
+Dialogue: 0,0:07:08.78,0:07:10.30,Default,,0,0,0,,There's only one Gum--
+Dialogue: 0,0:07:10.74,0:07:12.78,Default,,0,0,0,,Gumball, and that's me!
+Dialogue: 0,0:07:12.86,0:07:14.70,Default,,0,0,0,,Darwin! Do something!
+Dialogue: 0,0:07:14.78,0:07:15.86,Default,,0,0,0,,But-- But--
+Dialogue: 0,0:07:17.82,0:07:19.54,Default,,0,0,0,,Which one is the real Gumball?
+Dialogue: 0,0:07:20.38,0:07:22.34,Default,,0,0,0,,The one that's obviously not a robot!!
+Dialogue: 0,0:07:22.42,0:07:23.94,Default,,0,0,0,,-OK!\N-Ow!
+Dialogue: 0,0:07:24.02,0:07:25.10,Default,,0,0,0,,Why'd you do that?
+Dialogue: 0,0:07:25.18,0:07:26.26,Default,,0,0,0,,You told me to.
+Dialogue: 0,0:07:26.34,0:07:28.26,Default,,0,0,0,,I told you to hit the robot!
+Dialogue: 0,0:07:28.34,0:07:30.50,Default,,0,0,0,,That's exactly what the robot\Nwould have said.
+Dialogue: 0,0:07:30.58,0:07:34.14,Default,,0,0,0,,Ugh. Bobert, this has gone too far.\NWe need to reboot you.
+Dialogue: 0,0:07:34.22,0:07:37.90,Default,,0,0,0,,[in normal voice] Please allow me to say\None thing before you do.
+Dialogue: 0,0:07:37.98,0:07:40.06,Default,,0,0,0,,Ah. This is going to be sad.
+Dialogue: 0,0:07:40.14,0:07:41.74,Default,,0,0,0,,We're listening, buddy.
+Dialogue: 0,0:07:41.82,0:07:44.22,Default,,0,0,0,,Initiating self-defense protocol.
+Dialogue: 0,0:07:44.30,0:07:45.78,Default,,0,0,0,,[beeps]
+Dialogue: 0,0:07:52.30,0:07:53.14,Default,,0,0,0,,[both screaming]
+Dialogue: 0,0:07:57.58,0:07:59.62,Default,,0,0,0,,[Nicole] Richard, how are the boys doing?
+Dialogue: 0,0:07:59.70,0:08:01.18,Default,,0,0,0,,Oh, I'm playing!
+Dialogue: 0,0:08:01.26,0:08:03.54,Default,,0,0,0,,Richard, check on them, please.
+Dialogue: 0,0:08:05.10,0:08:06.90,Default,,0,0,0,,Hey, boys! You all right?
+Dialogue: 0,0:08:06.98,0:08:08.62,Default,,0,0,0,,[imitating Gumball]\NYeah, we're all right.
+Dialogue: 0,0:08:09.66,0:08:11.34,Default,,0,0,0,,Yeah, they're all right.
+Dialogue: 0,0:08:11.42,0:08:12.62,Default,,0,0,0,,[Gumball and Darwin screaming]
+Dialogue: 0,0:08:14.86,0:08:17.02,Default,,0,0,0,,OK, listen, you go out and distract him.
+Dialogue: 0,0:08:17.14,0:08:18.62,Default,,0,0,0,,I'll sneak up and reboot him.
+Dialogue: 0,0:08:18.70,0:08:20.02,Default,,0,0,0,,{\an8}No problem.
+Dialogue: 0,0:08:22.50,0:08:23.70,Default,,0,0,0,,Hey, B--
+Dialogue: 0,0:08:26.22,0:08:27.22,Default,,0,0,0,,[Gumball] Ha ha.
+Dialogue: 0,0:08:27.30,0:08:29.58,Default,,0,0,0,,How do you like that,\Nyou psychotic satellite dish?
+Dialogue: 0,0:08:48.78,0:08:50.14,Default,,0,0,0,,[squeaks]
+Dialogue: 0,0:08:57.66,0:09:00.06,Default,,0,0,0,,Aah.
+Dialogue: 0,0:09:17.18,0:09:18.38,Default,,0,0,0,,[powering down]
+Dialogue: 0,0:09:18.46,0:09:19.70,Default,,0,0,0,,Bobert, you coward!
+Dialogue: 0,0:09:19.82,0:09:22.98,Default,,0,0,0,,Why don't you fight me like a man,\Nyou... coward!
+Dialogue: 0,0:09:23.06,0:09:25.78,Default,,0,0,0,,Initiating hand-to-hand-combat mode.
+Dialogue: 0,0:09:28.14,0:09:29.94,Default,,0,0,0,,Ha, that's more like it.
+Dialogue: 0,0:09:33.62,0:09:35.06,Default,,0,0,0,,Karate chop!
+Dialogue: 0,0:09:38.18,0:09:39.46,Default,,0,0,0,,[soft cry]
+Dialogue: 0,0:09:39.70,0:09:42.06,Default,,0,0,0,,OK, man, give me your best shot.
+Dialogue: 0,0:09:42.14,0:09:43.10,Default,,0,0,0,,[punch blows]
+Dialogue: 0,0:09:47.38,0:09:49.78,Default,,0,0,0,,Is that all you got?
+Dialogue: 0,0:09:49.90,0:09:51.82,Default,,0,0,0,,There can be only one.
+Dialogue: 0,0:09:51.90,0:09:54.62,Default,,0,0,0,,I really wish that something\Nthat once seemed
+Dialogue: 0,0:09:54.70,0:09:57.46,Default,,0,0,0,,insignificant would come out\Nand help me right now.
+Dialogue: 0,0:09:57.54,0:09:58.94,Default,,0,0,0,,[Darwin] Hold on!
+Dialogue: 0,0:09:59.02,0:10:00.30,Default,,0,0,0,,I'll save yo--
+Dialogue: 0,0:10:01.46,0:10:03.86,Default,,0,0,0,,OK, something else insignificant.
+Dialogue: 0,0:10:03.98,0:10:06.34,Default,,0,0,0,,It's too late for that.
+Dialogue: 0,0:10:26.26,0:10:27.06,Default,,0,0,0,,Ha.
+Dialogue: 0,0:10:27.14,0:10:28.26,Default,,0,0,0,,Game over!
+Dialogue: 0,0:10:28.34,0:10:29.54,Default,,0,0,0,,It's reboot time!
+Dialogue: 0,0:10:30.26,0:10:32.38,Default,,0,0,0,,No, please.
+Dialogue: 0,0:10:32.46,0:10:35.26,Default,,0,0,0,,You made me in your image.\NWe are two of a kind.
+Dialogue: 0,0:10:35.38,0:10:38.02,Default,,0,0,0,,Think of the things we can do together,\NGumball.
+Dialogue: 0,0:10:38.10,0:10:40.38,Default,,0,0,0,,Please. Please don't reboot me.
+Dialogue: 0,0:10:40.46,0:10:41.58,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:10:41.70,0:10:43.66,Default,,0,0,0,,Let me think about it.
+Dialogue: 0,0:10:44.42,0:10:45.70,Default,,0,0,0,,No!
+Dialogue: 0,0:10:48.90,0:10:50.42,Default,,0,0,0,,Is he all right?
+Dialogue: 0,0:10:51.38,0:10:52.98,Default,,0,0,0,,Define "all right."
+Dialogue: 0,0:10:53.06,0:10:53.86,Default,,0,0,0,,Oh.
+Dialogue: 0,0:10:53.94,0:10:56.46,Default,,0,0,0,,You know what?\NI think it's better for everyone
+Dialogue: 0,0:10:56.54,0:10:58.54,Default,,0,0,0,,if you stay you and I stay me.
+Dialogue: 0,0:10:58.62,0:10:59.94,Default,,0,0,0,,Affirmative.
+Dialogue: 0,0:11:04.42,0:11:06.34,Default,,0,0,0,,This is even longer than last time.
+Dialogue: 0,0:11:07.06,0:11:08.94,Default,,0,0,0,,Come on, dude. Let's watch TV.
+Dialogue: 0,0:11:09.02,0:11:11.02,Default,,0,0,0,,Come on, dude. Let's watch TV.
+Dialogue: 0,0:11:11.10,0:11:12.42,Default,,0,0,0,,-What was that?\N-Nothing.
+Dialogue: 0,0:11:13.34,0:11:14.94,Default,,0,0,0,,Oh, OK! What are you waiting for?
+Dialogue: 0,0:11:15.02,0:11:16.90,Default,,0,0,0,,[in Darwin's voice]\NOh, OK! What are you waiting for?
+Dialogue: 0,0:11:28.26,0:11:30.90,Default,,0,0,0,,[Simian] Everyone, look at your maps!
+Dialogue: 0,0:11:31.38,0:11:34.50,Default,,0,0,0,,This is the route\Nwe'll be taking to the picnic area.
+Dialogue: 0,0:11:34.58,0:11:38.10,Default,,0,0,0,,We go along the path,\Navoiding the forest of doom,
+Dialogue: 0,0:11:38.18,0:11:41.10,Default,,0,0,0,,down the ravine,\Navoiding the forest of doom,
+Dialogue: 0,0:11:41.18,0:11:44.70,Default,,0,0,0,,along the lake,\Nstill avoiding the forest of doom,
+Dialogue: 0,0:11:44.78,0:11:48.18,Default,,0,0,0,,and arrive at the picnic area.
+Dialogue: 0,0:11:48.26,0:11:51.14,Default,,0,0,0,,-Understood?\N-Yes, Miss Simian.
+Dialogue: 0,0:11:51.22,0:11:54.58,Default,,0,0,0,,Did she say "avoid"\Nor "go through" the forest of doom?
+Dialogue: 0,0:11:54.66,0:11:56.78,Default,,0,0,0,,[sighs]\NWhat would you do without me, Darwin?
+Dialogue: 0,0:11:56.86,0:11:59.34,Default,,0,0,0,,She said "go through" the forest of doom.
+Dialogue: 0,0:11:59.42,0:12:02.06,Default,,0,0,0,,Am I right or am I right, Miss Simian?
+Dialogue: 0,0:12:02.14,0:12:03.14,Default,,0,0,0,,[both] Huh?
+Dialogue: 0,0:12:03.26,0:12:04.38,Default,,0,0,0,,-They're gone!\N-They're gone!
+Dialogue: 0,0:12:05.06,0:12:08.42,Default,,0,0,0,,Don't worry, buddy.\NStick with me, and you'll be just fine.
+Dialogue: 0,0:12:08.50,0:12:12.14,Default,,0,0,0,,We'll get to that picnic area\Nlong before they do.
+Dialogue: 0,0:12:13.74,0:12:15.54,Default,,0,0,0,,[cawing]
+Dialogue: 0,0:12:17.26,0:12:18.58,Default,,0,0,0,,You still got the map, right?
+Dialogue: 0,0:12:18.66,0:12:22.22,Default,,0,0,0,,Of course.\NI swallowed it, then memorized it.
+Dialogue: 0,0:12:22.30,0:12:24.66,Default,,0,0,0,,Oh, OK.
+Dialogue: 0,0:12:25.58,0:12:27.82,Default,,0,0,0,,Wait. How does that work?
+Dialogue: 0,0:12:27.98,0:12:29.50,Default,,0,0,0,,[growls]
+Dialogue: 0,0:12:35.14,0:12:35.94,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:12:37.30,0:12:38.82,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:12:39.90,0:12:42.94,Default,,0,0,0,,Darwin, you know what's important\Nin a situation like this?
+Dialogue: 0,0:12:43.02,0:12:44.26,Default,,0,0,0,,A map?
+Dialogue: 0,0:12:44.38,0:12:45.86,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:12:49.14,0:12:50.62,Default,,0,0,0,,No. Teamwork.
+Dialogue: 0,0:12:50.78,0:12:51.58,Default,,0,0,0,,Oh.
+Dialogue: 0,0:12:51.66,0:12:54.18,Default,,0,0,0,,-I was gonna say that next.\N-Don't worry, buddy.
+Dialogue: 0,0:12:54.26,0:12:57.34,Default,,0,0,0,,You're part of my team,\Nand I'm a born survivor.
+Dialogue: 0,0:12:57.42,0:12:59.22,Default,,0,0,0,,I'm glad I'm on your team.
+Dialogue: 0,0:12:59.30,0:13:01.26,Default,,0,0,0,,Hey, little squirrels.
+Dialogue: 0,0:13:01.46,0:13:02.70,Default,,0,0,0,,[chittering]
+Dialogue: 0,0:13:06.10,0:13:09.54,Default,,0,0,0,,All we have to do to find our way\Nis to follow nature's clues.
+Dialogue: 0,0:13:09.62,0:13:10.58,Default,,0,0,0,,What clues?
+Dialogue: 0,0:13:10.66,0:13:12.62,Default,,0,0,0,,The wind is one clue.
+Dialogue: 0,0:13:12.70,0:13:13.62,Default,,0,0,0,,Listen!
+Dialogue: 0,0:13:13.78,0:13:14.58,Default,,0,0,0,,[whooshing]
+Dialogue: 0,0:13:14.90,0:13:17.98,Default,,0,0,0,,[voice]{\i1} You're going the wrong way!{\i0}
+Dialogue: 0,0:13:18.06,0:13:19.18,Default,,0,0,0,,What did it tell you?
+Dialogue: 0,0:13:19.26,0:13:21.18,Default,,0,0,0,,It said we're going the right way.
+Dialogue: 0,0:13:21.26,0:13:23.38,Default,,0,0,0,,{\i1}I said "wrong way"!{\i0}
+Dialogue: 0,0:13:24.10,0:13:25.90,Default,,0,0,0,,Yep. Definitely. This is the way.
+Dialogue: 0,0:13:28.02,0:13:29.02,Default,,0,0,0,,{\i1}Losers.{\i0}
+Dialogue: 0,0:13:29.70,0:13:30.98,Default,,0,0,0,,[eagle screams]
+Dialogue: 0,0:13:31.06,0:13:33.10,Default,,0,0,0,,[Darwin] Oh, I guess the wind is wrong.
+Dialogue: 0,0:13:33.18,0:13:36.66,Default,,0,0,0,,Don't worry.\NI shall follow Miss Simian's smell!
+Dialogue: 0,0:13:36.78,0:13:37.78,Default,,0,0,0,,[sniffing]
+Dialogue: 0,0:13:44.58,0:13:46.06,Default,,0,0,0,,[muffled] That way!
+Dialogue: 0,0:13:46.14,0:13:47.18,Default,,0,0,0,,[buzzing]
+Dialogue: 0,0:13:47.30,0:13:48.18,Default,,0,0,0,,Oh.
+Dialogue: 0,0:13:48.26,0:13:50.18,Default,,0,0,0,,It kind of smells a bit like her.
+Dialogue: 0,0:13:50.26,0:13:51.34,Default,,0,0,0,,[scoffs]
+Dialogue: 0,0:13:51.46,0:13:54.06,Default,,0,0,0,,That's fine.\NWe shall find our way using the stars.
+Dialogue: 0,0:13:54.14,0:13:55.46,Default,,0,0,0,,But the sun is out.
+Dialogue: 0,0:13:56.02,0:13:59.54,Default,,0,0,0,,[sighs] The sun is a star, Darwin.
+Dialogue: 0,0:13:59.62,0:14:01.18,Default,,0,0,0,,Let's look directly at it.
+Dialogue: 0,0:14:09.58,0:14:12.54,Default,,0,0,0,,There are no words to express the pain\Nthat I feel right now.
+Dialogue: 0,0:14:12.62,0:14:13.62,Default,,0,0,0,,Sure there are.
+Dialogue: 0,0:14:13.82,0:14:15.74,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:14:15.86,0:14:17.90,Default,,0,0,0,,Come on. This way.
+Dialogue: 0,0:14:20.46,0:14:22.06,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:14:27.90,0:14:29.58,Default,,0,0,0,,-Gumball?\N-Hmm.
+Dialogue: 0,0:14:29.66,0:14:31.10,Default,,0,0,0,,Are we lost?
+Dialogue: 0,0:14:36.18,0:14:37.02,Default,,0,0,0,,[Gumball] Yep.
+Dialogue: 0,0:14:39.78,0:14:41.06,Default,,0,0,0,,So, where do we go now?
+Dialogue: 0,0:14:42.46,0:14:44.22,Default,,0,0,0,,I don't know, dude.
+Dialogue: 0,0:14:44.30,0:14:45.78,Default,,0,0,0,,I'm no survivor.
+Dialogue: 0,0:14:45.90,0:14:47.50,Default,,0,0,0,,I'm just useless.
+Dialogue: 0,0:14:48.02,0:14:49.62,Default,,0,0,0,,But we're still alive.
+Dialogue: 0,0:14:49.70,0:14:51.74,Default,,0,0,0,,Hungry, cold, and lost...
+Dialogue: 0,0:14:51.82,0:14:52.78,Default,,0,0,0,,But alive!
+Dialogue: 0,0:14:53.26,0:14:55.26,Default,,0,0,0,,And we're still a team.
+Dialogue: 0,0:14:55.34,0:14:57.14,Default,,0,0,0,,I know you can get us out of here.
+Dialogue: 0,0:14:57.22,0:14:58.22,Default,,0,0,0,,Let's have lunch.
+Dialogue: 0,0:14:58.30,0:14:59.46,Default,,0,0,0,,You'll feel better.
+Dialogue: 0,0:14:59.54,0:15:02.38,Default,,0,0,0,,Fish flakes or diet fish flakes?
+Dialogue: 0,0:15:02.46,0:15:03.30,Default,,0,0,0,,You're right, buddy!
+Dialogue: 0,0:15:03.38,0:15:06.90,Default,,0,0,0,,I am a survivor,\Nand I will get us to the picnic!
+Dialogue: 0,0:15:07.66,0:15:09.26,Default,,0,0,0,,Can I have the diet fish flakes?
+Dialogue: 0,0:15:09.34,0:15:11.02,Default,,0,0,0,,You don't want to eat that.
+Dialogue: 0,0:15:11.18,0:15:11.98,Default,,0,0,0,,[thud]
+Dialogue: 0,0:15:12.06,0:15:15.34,Default,,0,0,0,,Not when you're in the middle\Nof nature's supermarket.
+Dialogue: 0,0:15:15.42,0:15:16.42,Default,,0,0,0,,What?
+Dialogue: 0,0:15:17.66,0:15:18.94,Default,,0,0,0,,Look at this tree, Darwin.
+Dialogue: 0,0:15:19.34,0:15:22.70,Default,,0,0,0,,It's made from little bits,\Nwhich themselves are made from
+Dialogue: 0,0:15:22.78,0:15:24.46,Default,,0,0,0,,{\i1}the smallest bits of all--{\i0}
+Dialogue: 0,0:15:24.54,0:15:28.50,Default,,0,0,0,,{\i1}Circles, circles with other little circles{\i0}\N{\i1}going around them.{\i0}
+Dialogue: 0,0:15:28.58,0:15:33.70,Default,,0,0,0,,{\i1}So, since everything is made{\i0}\N{\i1}from circles, then so is food.{\i0}
+Dialogue: 0,0:15:33.82,0:15:37.58,Default,,0,0,0,,Which means this rock is exactly\Nthe same as a chicken nugget.
+Dialogue: 0,0:15:37.66,0:15:38.78,Default,,0,0,0,,So let's eat it!
+Dialogue: 0,0:15:40.58,0:15:41.38,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:15:41.54,0:15:44.14,Default,,0,0,0,,Circle nugget tastes like a rock.
+Dialogue: 0,0:15:44.22,0:15:45.58,Default,,0,0,0,,Don't worry, dude.
+Dialogue: 0,0:15:45.66,0:15:47.82,Default,,0,0,0,,There's loads of stuff made of circles.
+Dialogue: 0,0:15:47.90,0:15:51.38,Default,,0,0,0,,That's why it's called the circle of life.
+Dialogue: 0,0:15:52.42,0:15:54.06,Default,,0,0,0,,Is that made of circles, too?
+Dialogue: 0,0:15:58.22,0:16:01.50,Default,,0,0,0,,Even better than circles.\NIt's made of meat!
+Dialogue: 0,0:16:01.58,0:16:03.10,Default,,0,0,0,,But we don't have a weapon.
+Dialogue: 0,0:16:03.18,0:16:03.98,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:16:04.26,0:16:07.06,Default,,0,0,0,,Hang on, Darwin.\NI don't need weapons. I got claws.
+Dialogue: 0,0:16:07.14,0:16:09.94,Default,,0,0,0,,I am a predator. Hear me roar!
+Dialogue: 0,0:16:10.02,0:16:11.26,Default,,0,0,0,,[meows]
+Dialogue: 0,0:16:12.10,0:16:14.46,Default,,0,0,0,,Let's sneak up on him. Grr.
+Dialogue: 0,0:16:15.30,0:16:16.62,Default,,0,0,0,,[roars]
+Dialogue: 0,0:16:22.10,0:16:23.38,Default,,0,0,0,,-Gumball?\N-Shh!
+Dialogue: 0,0:16:24.06,0:16:25.70,Default,,0,0,0,,-I haven't got claws.\N-Shh.
+Dialogue: 0,0:16:27.14,0:16:28.58,Default,,0,0,0,,But I got fins.
+Dialogue: 0,0:16:28.66,0:16:30.86,Default,,0,0,0,,I could fish-slap the beautiful creature.
+Dialogue: 0,0:16:30.94,0:16:31.78,Default,,0,0,0,,Shh...
+Dialogue: 0,0:16:31.90,0:16:35.10,Default,,0,0,0,,Dude! We're trying to sneak up on it!
+Dialogue: 0,0:16:37.14,0:16:38.62,Default,,0,0,0,,[buzzing]
+Dialogue: 0,0:16:39.30,0:16:40.86,Default,,0,0,0,,Come on! Get him!
+Dialogue: 0,0:16:40.94,0:16:43.42,Default,,0,0,0,,-Uh, you first.\N-OK.
+Dialogue: 0,0:16:45.06,0:16:45.90,Default,,0,0,0,,[groans]
+Dialogue: 0,0:16:46.02,0:16:47.30,Default,,0,0,0,,Can we eat it now?
+Dialogue: 0,0:16:51.74,0:16:52.82,Default,,0,0,0,,Whoops!
+Dialogue: 0,0:16:52.90,0:16:53.86,Default,,0,0,0,,[nervous chuckle]
+Dialogue: 0,0:16:56.34,0:16:58.38,Default,,0,0,0,,Maybe we should try something smaller.
+Dialogue: 0,0:17:01.34,0:17:03.02,Default,,0,0,0,,Why are we smiling?
+Dialogue: 0,0:17:03.74,0:17:05.90,Default,,0,0,0,,Gumball, please, please don't eat it!
+Dialogue: 0,0:17:06.46,0:17:08.58,Default,,0,0,0,,It's him or us, dude.\NWe got to eat something.
+Dialogue: 0,0:17:08.70,0:17:11.66,Default,,0,0,0,,But look at him! He's so cute!
+Dialogue: 0,0:17:13.22,0:17:14.34,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:17:19.22,0:17:21.06,Default,,0,0,0,,What was I thinking?
+Dialogue: 0,0:17:21.14,0:17:22.74,Default,,0,0,0,,I'm sorry, little dude.
+Dialogue: 0,0:17:23.18,0:17:25.70,Default,,0,0,0,,Bye-bye! Cherish your freedom!
+Dialogue: 0,0:17:25.78,0:17:27.54,Default,,0,0,0,,Never abandon your dreams!
+Dialogue: 0,0:17:27.62,0:17:29.10,Default,,0,0,0,,And have a beautiful life!
+Dialogue: 0,0:17:29.22,0:17:30.18,Default,,0,0,0,,[roars]
+Dialogue: 0,0:17:34.02,0:17:35.18,Default,,0,0,0,,[growls]
+Dialogue: 0,0:17:36.62,0:17:38.46,Default,,0,0,0,,[munching]
+Dialogue: 0,0:17:49.94,0:17:51.66,Default,,0,0,0,,That was horrible.
+Dialogue: 0,0:17:51.74,0:17:53.58,Default,,0,0,0,,Well, it's nature's way, Darwin.
+Dialogue: 0,0:17:53.66,0:17:54.98,Default,,0,0,0,,He was at the bottom of the food chain.
+Dialogue: 0,0:17:55.50,0:17:57.50,Default,,0,0,0,,Who's at the bottom now?
+Dialogue: 0,0:17:59.02,0:18:01.14,Default,,0,0,0,,[growls]
+Dialogue: 0,0:18:01.22,0:18:02.26,Default,,0,0,0,,[panting]
+Dialogue: 0,0:18:02.74,0:18:04.30,Default,,0,0,0,,I think he's gone.
+Dialogue: 0,0:18:04.38,0:18:06.58,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:18:06.82,0:18:07.86,Default,,0,0,0,,What was that?
+Dialogue: 0,0:18:07.94,0:18:09.26,Default,,0,0,0,,It's my tummy.
+Dialogue: 0,0:18:09.34,0:18:12.38,Default,,0,0,0,,Well, stop it!\NYou're gonna attract another predator!
+Dialogue: 0,0:18:12.46,0:18:13.54,Default,,0,0,0,,But I'm hungry.
+Dialogue: 0,0:18:13.62,0:18:15.94,Default,,0,0,0,,Oh, will you please stop talking\Nabout food?
+Dialogue: 0,0:18:16.02,0:18:16.90,Default,,0,0,0,,OK.
+Dialogue: 0,0:18:18.46,0:18:19.74,Default,,0,0,0,,I'm cold.
+Dialogue: 0,0:18:19.82,0:18:21.74,Default,,0,0,0,,[scoffs] Fine. Let's make a fire.
+Dialogue: 0,0:18:24.86,0:18:27.06,Default,,0,0,0,,Faster! Faster!
+Dialogue: 0,0:18:27.14,0:18:28.30,Default,,0,0,0,,Faster!
+Dialogue: 0,0:18:29.50,0:18:31.78,Default,,0,0,0,,It's useless! It's never gonna work!
+Dialogue: 0,0:18:32.58,0:18:33.54,Default,,0,0,0,,[screams]
+Dialogue: 0,0:18:43.62,0:18:45.10,Default,,0,0,0,,Gumball, it worked!
+Dialogue: 0,0:18:45.18,0:18:46.42,Default,,0,0,0,,Of course it did.
+Dialogue: 0,0:18:46.50,0:18:48.54,Default,,0,0,0,,I told you I was a born survivor.
+Dialogue: 0,0:18:48.62,0:18:50.42,Default,,0,0,0,,-Good work, team.\N-High five!
+Dialogue: 0,0:18:50.54,0:18:51.54,Default,,0,0,0,,[thunder]
+Dialogue: 0,0:18:59.98,0:19:01.82,Default,,0,0,0,,[stomach rumbles]
+Dialogue: 0,0:19:01.90,0:19:03.98,Default,,0,0,0,,I'm really hungry.
+Dialogue: 0,0:19:04.10,0:19:05.90,Default,,0,0,0,,Yeah, me too.
+Dialogue: 0,0:19:07.50,0:19:10.50,Default,,0,0,0,,Anyone for a fourth helping?
+Dialogue: 0,0:19:10.58,0:19:11.78,Default,,0,0,0,,I'll have it!
+Dialogue: 0,0:19:11.86,0:19:13.46,Default,,0,0,0,,Oops! I split myself!
+Dialogue: 0,0:19:16.78,0:19:18.98,Default,,0,0,0,,I'm so hungry!
+Dialogue: 0,0:19:19.06,0:19:21.66,Default,,0,0,0,,I think I've started to digest myself.
+Dialogue: 0,0:19:21.74,0:19:25.18,Default,,0,0,0,,And there's no food around here for miles!
+Dialogue: 0,0:19:25.26,0:19:27.42,Default,,0,0,0,,{\an8}Oh, yes, there is.
+Dialogue: 0,0:19:27.50,0:19:28.82,Default,,0,0,0,,What?
+Dialogue: 0,0:19:28.90,0:19:29.94,Default,,0,0,0,,[Gumball screaming]
+Dialogue: 0,0:19:33.58,0:19:35.54,Default,,0,0,0,,What is wrong with you?
+Dialogue: 0,0:19:35.62,0:19:37.30,Default,,0,0,0,,You ate all my clothes!
+Dialogue: 0,0:19:37.38,0:19:40.62,Default,,0,0,0,,Well, maybe you shouldn't have\Nthrown away my lunch box.
+Dialogue: 0,0:19:40.70,0:19:43.10,Default,,0,0,0,,Yeah, I know. I'm sorry.
+Dialogue: 0,0:19:43.38,0:19:45.90,Default,,0,0,0,,You wouldn't be naked\Nif I had my lunch box.
+Dialogue: 0,0:19:45.98,0:19:47.90,Default,,0,0,0,,Yeah, yeah, I get it.
+Dialogue: 0,0:19:47.98,0:19:50.38,Default,,0,0,0,,I sure wish I had my lunch box.
+Dialogue: 0,0:19:50.46,0:19:52.62,Default,,0,0,0,,[imitating Darwin]\NLunch box, lunch box, lunch box!
+Dialogue: 0,0:19:52.70,0:19:54.82,Default,,0,0,0,,Aw, you just don't get it, do you?
+Dialogue: 0,0:19:55.30,0:19:56.82,Default,,0,0,0,,You're holding me back!
+Dialogue: 0,0:19:56.90,0:19:59.58,Default,,0,0,0,,You're on your own!\NSee you later, buddy!
+Dialogue: 0,0:19:59.66,0:20:01.46,Default,,0,0,0,,You can find your own way to the picnic!
+Dialogue: 0,0:20:01.54,0:20:03.98,Default,,0,0,0,,But... I thought we were a team.
+Dialogue: 0,0:20:04.06,0:20:05.82,Default,,0,0,0,,I don't need anyone on my team!
+Dialogue: 0,0:20:05.90,0:20:08.30,Default,,0,0,0,,I am a born survivor!
+Dialogue: 0,0:20:08.38,0:20:09.22,Default,,0,0,0,,Aah.
+Dialogue: 0,0:20:09.30,0:20:10.74,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:20:13.42,0:20:15.22,Default,,0,0,0,,Aah.
+Dialogue: 0,0:20:16.98,0:20:19.50,Default,,0,0,0,,See? I survived.
+Dialogue: 0,0:20:19.62,0:20:21.50,Default,,0,0,0,,[growling]
+Dialogue: 0,0:20:34.02,0:20:36.30,Default,,0,0,0,,Somebody, please help me!
+Dialogue: 0,0:20:40.42,0:20:42.74,Default,,0,0,0,,{\an8}Nobody messes with my team!
+Dialogue: 0,0:20:43.10,0:20:44.02,Default,,0,0,0,,[gasp]
+Dialogue: 0,0:20:44.66,0:20:46.30,Default,,0,0,0,,[laughter]
+Dialogue: 0,0:20:48.86,0:20:50.62,Default,,0,0,0,,Don't make me hurt you!
+Dialogue: 0,0:20:50.70,0:20:52.38,Default,,0,0,0,,Darwin, what are you doing?
+Dialogue: 0,0:20:57.10,0:20:59.10,Default,,0,0,0,,Bad! Bad predator!
+Dialogue: 0,0:20:59.18,0:21:00.06,Default,,0,0,0,,[sobs]
+Dialogue: 0,0:21:03.14,0:21:05.38,Default,,0,0,0,,{\an8}And there's plenty more\Nwhere that came from.
+Dialogue: 0,0:21:09.62,0:21:12.30,Default,,0,0,0,,You-- You came back to save me?
+Dialogue: 0,0:21:12.38,0:21:15.30,Default,,0,0,0,,Of course.\NWe're a team, remember?
+Dialogue: 0,0:21:15.38,0:21:17.98,Default,,0,0,0,,I'm sorry I was such a jerk to you before.
+Dialogue: 0,0:21:18.06,0:21:23.78,Default,,0,0,0,,I guess I was really hungry\Nand cold and... naked.
+Dialogue: 0,0:21:23.86,0:21:26.02,Default,,0,0,0,,Maybe you shouldn't have\Nthrown away my lunch box.
+Dialogue: 0,0:21:26.10,0:21:27.06,Default,,0,0,0,,I know.
+Dialogue: 0,0:21:27.14,0:21:28.62,Default,,0,0,0,,And swallowed the map.
+Dialogue: 0,0:21:28.70,0:21:29.90,Default,,0,0,0,,Yeah, sorry.
+Dialogue: 0,0:21:29.98,0:21:31.22,Default,,0,0,0,,And got us lost.
+Dialogue: 0,0:21:31.30,0:21:32.46,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:21:32.54,0:21:33.74,Default,,0,0,0,,And made me chew on a rock.
+Dialogue: 0,0:21:33.82,0:21:35.90,Default,,0,0,0,,All right! I said I was sorry!
+Dialogue: 0,0:21:36.50,0:21:38.78,Default,,0,0,0,,So... still friends?
+Dialogue: 0,0:21:38.86,0:21:40.18,Default,,0,0,0,,Of course!
+Dialogue: 0,0:21:40.70,0:21:42.34,Default,,0,0,0,,[both sigh]
+Dialogue: 0,0:21:43.46,0:21:44.94,Default,,0,0,0,,Cool, 'cause I twisted my ankle,
+Dialogue: 0,0:21:45.06,0:21:47.14,Default,,0,0,0,,so you're gonna have to carry me\Nto the picnic area.
+Dialogue: 0,0:21:50.14,0:21:50.98,Default,,0,0,0,,[all] Ew!
+Dialogue: 0,0:21:51.06,0:21:52.18,Default,,0,0,0,,Look, Darwin--
+Dialogue: 0,0:21:52.82,0:21:53.82,Default,,0,0,0,,Food!
+Dialogue: 0,0:21:53.94,0:21:55.54,Default,,0,0,0,,[munching]
+Dialogue: 0,0:21:56.30,0:21:59.90,Default,,0,0,0,,Miss Simian, Gumball's eating\Nfrom the trash can!
+Dialogue: 0,0:21:59.98,0:22:02.10,Default,,0,0,0,,-And he's naked.\N-Don't care!
+Dialogue: 0,0:22:02.18,0:22:04.10,Default,,0,0,0,,Everybody, back to the bus!
+Dialogue: 0,0:22:04.18,0:22:07.46,Default,,0,0,0,,Go along the path,\Navoiding the forest of doom,
+Dialogue: 0,0:22:07.54,0:22:09.66,Default,,0,0,0,,and the ravine, avoiding the forest...
+Dialogue: 0,0:22:09.74,0:22:11.86,Default,,0,0,0,,That was so good!
+Dialogue: 0,0:22:12.22,0:22:13.02,Default,,0,0,0,,Huh?
+Dialogue: 0,0:22:13.58,0:22:14.54,Default,,0,0,0,,[Gumball and Darwin] They're gone!
+Dialogue: 0,0:22:15.94,0:22:19.38,Default,,0,0,0,,[Darwin] Did she say "avoid"\Nor "go through" the forest of doom?
+Dialogue: 0,0:22:19.94,0:22:21.78,Default,,0,0,0,,[theme music playing]
